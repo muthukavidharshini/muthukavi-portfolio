@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ai-navy: #0a0a1a;
+  --color-ai-blue: #00f0ff;
+  --color-ai-purple: #8a2be2;
+  --color-ai-black: #050505;
+  --color-ai-glass: rgba(255, 255, 255, 0.05);
+  --color-ai-glass-border: rgba(255, 255, 255, 0.1);
+  --font-sans: 'Inter', 'Outfit', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ai-black text-slate-300 font-sans antialiased overflow-x-hidden;
+  }
+
+  ::selection {
+    @apply bg-ai-blue/30 text-ai-blue;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-ai-black;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-ai-purple/50 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-ai-purple;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-ai-glass backdrop-blur-md border border-ai-glass-border rounded-2xl shadow-[0_4px_30px_rgba(0,0,0,0.1)];
+  }
+  
+  .glow-text {
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(138, 43, 226, 0.5);
+  }
+  
+  .glow-border {
+    @apply relative;
+  }
+  .glow-border::before {
+    content: '';
+    @apply absolute inset-0 -z-10 rounded-[inherit] p-[1px] bg-gradient-to-r from-ai-blue to-ai-purple opacity-50 transition-opacity duration-300;
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+  }
+  .glass-card:hover .glow-border::before {
+    @apply opacity-100;
+  }
+}
