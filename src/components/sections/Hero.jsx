@@ -50,10 +50,11 @@ export const Hero = ({ onOpenResume }) => {
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="mb-8 inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-ai-blue/50 bg-ai-blue/10 text-ai-blue text-sm md:text-base font-mono tracking-wider shadow-[0_0_20px_rgba(0,240,255,0.4)]"
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="mb-6 flex items-center justify-center gap-2 text-slate-300 text-sm md:text-base font-medium tracking-[0.2em] uppercase drop-shadow-[0_0_8px_rgba(255,255,255,0.3)]"
             >
-              <Sparkles size={18} /> Welcome to my portfolio
+              <Sparkles size={16} className="text-ai-blue" />
+              <span>Welcome to my portfolio</span>
             </motion.div>
 
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[4.5rem] font-bold mb-8 font-sans tracking-tight leading-tight flex flex-col items-center w-full">

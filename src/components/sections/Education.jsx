@@ -58,7 +58,6 @@ export const Education = () => {
     {
       degree: "Secondary School Leaving Certificate (SSLC)",
       institution: "Government Model Higher Secondary School, Tirupur",
-      score: "90%",
       period: "2020 – 2021",
       status: "Completed",
       color: "from-yellow-400 to-orange-400",
@@ -122,10 +121,12 @@ export const Education = () => {
                         <span className="font-medium tracking-wide">{edu.period}</span>
                       </div>
                       
-                      <div className="flex items-center gap-3">
-                        <Award size={20} className="text-yellow-400 shrink-0" />
-                        <span className="font-bold text-white tracking-wide">{edu.score}</span>
-                      </div>
+                      {edu.score && (
+                        <div className="flex items-center gap-3">
+                          <Award size={20} className="text-yellow-400 shrink-0" />
+                          <span className="font-bold text-white tracking-wide">{edu.score}</span>
+                        </div>
+                      )}
                     </div>
                   </div>
 

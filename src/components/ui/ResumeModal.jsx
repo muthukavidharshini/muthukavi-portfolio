@@ -9,9 +9,9 @@ export const ResumeModal = ({ isOpen, onClose }) => {
   const handleDownload = () => {
     setIsDownloading(true);
     setTimeout(() => {
-      // Simulate download link click
+      // Trigger the actual resume file download
       const link = document.createElement('a');
-      link.href = '/resume-placeholder.pdf'; // Must be replaced by actual file
+      link.href = '/Muthukavi_resume.pdf';
       link.download = 'Muthukavi_Dharshini_Resume.pdf';
       document.body.appendChild(link);
       link.click();

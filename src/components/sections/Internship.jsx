@@ -54,7 +54,7 @@ export const Internship = () => {
       company: "Nordia InfoTech",
       role: "Full Stack Development Intern",
       project: "Responsive Full Stack Web Applications",
-      duration: "2025",
+      duration: "2026",
       location: "Coimbatore",
       overview: "Assisted in developing responsive web applications using modern frontend and backend technologies. Worked on creating user-friendly UI components and improving website responsiveness.",
       tech: ["HTML5", "CSS3", "JavaScript", "React.js", "Node.js Basics", "MongoDB", "GitHub"],
@@ -84,6 +84,43 @@ export const Internship = () => {
           { src: "https://images.unsplash.com/photo-1555099962-4199c345e5dd?q=80&w=1200&auto=format&fit=crop", title: "Version Control & Debugging", desc: "Collaborating via GitHub, resolving complex UI bugs, and streamlining the deployment workflow." }
         ]
       }
+    },
+    {
+      id: 3,
+      company: "Let's GameTech",
+      role: "Software Development Intern",
+      project: "Software Development & UI Implementation",
+      duration: "1 Month — 2024",
+      location: "Remote",
+      overview: "Assisted in software development and UI implementation tasks, focusing on frontend web technologies and responsive interface design. Collaborated on improving user experience and application functionality.",
+      tech: ["HTML", "CSS", "JavaScript", "React.js", "GitHub"],
+      iconColor: "text-emerald-400",
+      gradientStart: "from-emerald-400",
+      gradientEnd: "to-teal-400",
+      bgGradient: "from-emerald-400/20 to-teal-400/20",
+      shadowGlow: "rgba(52,211,153,0.2)",
+      coverImage: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1000&auto=format&fit=crop",
+      modal: {
+        stats: [
+          { icon: <Code className="text-emerald-400" size={20} />, label: "UI Components", value: "Multiple" },
+          { icon: <MonitorSmartphone className="text-teal-400" size={20} />, label: "Responsive Pages", value: "100%" },
+          { icon: <GitBranch className="text-green-400" size={20} />, label: "Workflow", value: "Agile" }
+        ],
+        points: [
+          "Assisted in software development and UI implementation tasks.",
+          "Worked on frontend web technologies and responsive interface design.",
+          "Collaborated on improving user experience and application functionality.",
+          "Learned practical software development workflow and debugging techniques.",
+          "Gained exposure to real-time project collaboration and development practices."
+        ],
+        slidesTitle: "UI Implementation Workflows",
+        slidesIcon: <LayoutTemplate size={20} />,
+        slides: [
+          { src: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop", title: "Frontend Web Technologies", desc: "Working with HTML, CSS, JavaScript, and React.js to build dynamic user interfaces." },
+          { src: "https://images.unsplash.com/photo-1618477388954-7852f32655cb?q=80&w=1200&auto=format&fit=crop", title: "Responsive Interface Design", desc: "Ensuring applications are fully responsive and provide an optimal user experience across all devices." },
+          { src: "https://images.unsplash.com/photo-1555099962-4199c345e5dd?q=80&w=1200&auto=format&fit=crop", title: "Collaboration & Debugging", desc: "Learning practical software development workflow, debugging techniques, and real-time collaboration using GitHub." }
+        ]
+      }
     }
   ];
 
@@ -107,7 +144,7 @@ export const Internship = () => {
           gradient="from-yellow-400 to-purple-400"
         />
 
-        <div className="max-w-6xl mx-auto mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div className="max-w-7xl mx-auto mt-12 grid grid-cols-1 lg:grid-cols-3 gap-8">
           
           {internshipsData.map((intern, index) => (
             <motion.div 

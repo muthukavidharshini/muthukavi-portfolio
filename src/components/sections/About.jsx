@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { SectionHeading } from '../ui/SectionHeading';
 import { Target, Brain, Code, Lightbulb } from 'lucide-react';
+import { WorkspaceIllustration } from '../ui/WorkspaceIllustration';
 
 const AdvancedParticles = () => {
   const [nodes, setNodes] = useState([]);
@@ -199,79 +200,7 @@ export const About = () => {
             transition={{ duration: 0.6 }}
             className="w-full lg:w-[45%] flex justify-center order-1 lg:order-2"
           >
-            <div className="relative w-full aspect-square max-w-md rounded-2xl glass-card flex flex-col items-center justify-center overflow-hidden border border-ai-glass-border/50 glow-border group bg-ai-black/60 backdrop-blur-md">
-              
-              {/* Background Particles/Glow */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-cyan-500/10 via-transparent to-blue-600/10 opacity-50 group-hover:opacity-100 transition-opacity duration-700" />
-              
-              {/* Futuristic Desktop Setup */}
-              <div className="relative z-10 w-[80%] h-[60%] flex flex-col items-center justify-end preserve-3d">
-                
-                {/* Floating Hologram Screen (Top Left) */}
-                <motion.div 
-                  animate={{ y: [-5, 5, -5], rotateY: [-10, 10, -10] }}
-                  transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute -top-12 -left-8 w-24 h-16 bg-ai-black/80 backdrop-blur-md border border-cyan-400/50 rounded-lg p-2 shadow-[0_0_15px_rgba(34,211,238,0.3)] z-20"
-                >
-                  <div className="h-2 w-1/2 bg-cyan-400/50 rounded mb-1" />
-                  <div className="h-1 w-full bg-slate-600 rounded mb-1" />
-                  <div className="h-1 w-3/4 bg-slate-600 rounded" />
-                </motion.div>
-
-                {/* Floating Hologram Screen (Top Right) */}
-                <motion.div 
-                  animate={{ y: [5, -5, 5], rotateY: [10, -10, 10] }}
-                  transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                  className="absolute -top-4 -right-10 w-28 h-20 bg-ai-black/80 backdrop-blur-md border border-blue-500/50 rounded-lg p-2 shadow-[0_0_15px_rgba(59,130,246,0.3)] z-20 flex flex-col justify-between"
-                >
-                  <div className="flex items-end gap-1 h-8">
-                    <motion.div animate={{ height: ['20%', '80%', '40%'] }} transition={{ duration: 2, repeat: Infinity }} className="w-2 bg-blue-500 rounded-t" />
-                    <motion.div animate={{ height: ['60%', '30%', '90%'] }} transition={{ duration: 2.5, repeat: Infinity }} className="w-2 bg-cyan-400 rounded-t" />
-                    <motion.div animate={{ height: ['40%', '100%', '60%'] }} transition={{ duration: 1.5, repeat: Infinity }} className="w-2 bg-purple-500 rounded-t" />
-                  </div>
-                  <div className="text-[8px] text-blue-300 font-mono">System Active</div>
-                </motion.div>
-
-                {/* Main Monitor */}
-                <div className="w-full h-[75%] bg-ai-black rounded-xl border-2 border-slate-700 p-2 relative shadow-[0_0_30px_rgba(34,211,238,0.2)] overflow-hidden">
-                  <div className="w-full h-full bg-slate-900 rounded border border-slate-800 p-3 flex flex-col gap-2 relative">
-                    {/* IDE Code Lines */}
-                    <div className="w-16 h-2 bg-slate-600 rounded" />
-                    <div className="w-full h-2 bg-slate-700 rounded pl-4 flex gap-2">
-                      <div className="w-8 h-full bg-purple-400/80 rounded" />
-                      <div className="w-12 h-full bg-cyan-400/80 rounded" />
-                    </div>
-                    <div className="w-3/4 h-2 bg-slate-700 rounded pl-4 flex gap-2">
-                      <div className="w-10 h-full bg-blue-400/80 rounded" />
-                      <div className="w-16 h-full bg-green-400/80 rounded" />
-                    </div>
-                    <div className="w-1/2 h-2 bg-slate-700 rounded pl-8" />
-                    
-                    {/* Scanning Line */}
-                    <motion.div 
-                      animate={{ top: ['0%', '100%', '0%'] }}
-                      transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
-                      className="absolute left-0 right-0 h-4 bg-gradient-to-b from-transparent via-cyan-400/20 to-transparent z-10"
-                    />
-                  </div>
-                </div>
-
-                {/* Monitor Stand */}
-                <div className="w-8 h-[15%] bg-slate-700 relative">
-                  <div className="absolute inset-0 bg-gradient-to-r from-slate-800 to-slate-600" />
-                </div>
-                <div className="w-32 h-[10%] bg-slate-800 rounded-t-lg border-t border-slate-600" />
-                
-              </div>
-
-              {/* Moving Tech Particles at bottom */}
-              <div className="absolute bottom-4 flex gap-4 w-full justify-center opacity-70">
-                <motion.div animate={{ y: [0, -10, 0] }} transition={{ duration: 2, repeat: Infinity }} className="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_rgba(34,211,238,1)]" />
-                <motion.div animate={{ y: [0, -15, 0] }} transition={{ duration: 2.5, repeat: Infinity, delay: 0.2 }} className="w-2 h-2 rounded-full bg-blue-500 shadow-[0_0_8px_rgba(59,130,246,1)]" />
-                <motion.div animate={{ y: [0, -8, 0] }} transition={{ duration: 1.8, repeat: Infinity, delay: 0.4 }} className="w-2 h-2 rounded-full bg-purple-500 shadow-[0_0_8px_rgba(168,85,247,1)]" />
-              </div>
-
-            </div>
+            <WorkspaceIllustration />
           </motion.div>
 
         </div>
