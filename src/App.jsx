@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { motion, useScroll, useSpring } from 'framer-motion';
 import { ParticleBackground } from './components/ParticleBackground';
 import { Navbar } from './components/Navbar';
@@ -11,13 +11,11 @@ import { Internship } from './components/sections/Internship';
 import { Certifications } from './components/sections/Certifications';
 import { Contact } from './components/sections/Contact';
 import { Footer } from './components/Footer';
-import { LoadingScreen } from './components/ui/LoadingScreen';
 import { CustomCursor } from './components/ui/CustomCursor';
 import { ChatbotButton } from './components/ui/ChatbotButton';
 import { ResumeModal, FloatingResumeButton } from './components/ui/ResumeModal';
 
 function App() {
-  const [loading, setLoading] = useState(true);
   const [isResumeOpen, setIsResumeOpen] = useState(false);
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, {
@@ -28,7 +26,6 @@ function App() {
 
   return (
     <div className="relative min-h-screen selection:bg-ai-blue/30 selection:text-ai-blue">
-      {loading && <LoadingScreen onComplete={() => setLoading(false)} />}
       <CustomCursor />
       
       {/* Scroll Progress Bar */}
